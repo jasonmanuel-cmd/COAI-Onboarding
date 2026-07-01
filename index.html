@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>COAI — Website Onboarding</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Orbitron:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <!-- ───── LEFT SIDEBAR ───── -->
+  <aside class="sidebar">
+    <div class="sidebar-inner">
+
+      <div class="logo">
+        <img src="logo.png" alt="Chaotically Organized AI" class="logo-img" onerror="this.style.display='none'; document.querySelector('.logo-fallback').style.display='flex';">
+        <div class="logo-fallback" style="display:none;">
+          <span class="logo-mark">C</span>
+          <span class="logo-wordmark">COAI</span>
+        </div>
+      </div>
+
+      <div class="sidebar-tagline">Your website.<br>Your code.<br>Your business.</div>
+
+      <nav class="steps-nav" id="stepsNav">
+        <div class="step-item active" data-for="1">
+          <div class="step-dot"><span>1</span></div>
+          <div class="step-info">
+            <div class="step-title">Your Business</div>
+            <div class="step-desc">Name, industry, contact</div>
+          </div>
+        </div>
+        <div class="step-item" data-for="2">
+          <div class="step-dot"><span>2</span></div>
+          <div class="step-info">
+            <div class="step-title">Web Presence</div>
+            <div class="step-desc">Current site, domain</div>
+          </div>
+        </div>
+        <div class="step-item" data-for="3">
+          <div class="step-dot"><span>3</span></div>
+          <div class="step-info">
+            <div class="step-title">Goals</div>
+            <div class="step-desc">What your site must do</div>
+          </div>
+        </div>
+        <div class="step-item" data-for="4">
+          <div class="step-dot"><span>4</span></div>
+          <div class="step-info">
+            <div class="step-title">Pages &amp; Features</div>
+            <div class="step-desc">What to build</div>
+          </div>
+        </div>
+        <div class="step-item" data-for="5">
+          <div class="step-dot"><span>5</span></div>
+          <div class="step-info">
+            <div class="step-title">Brand &amp; Content</div>
+            <div class="step-desc">Look, feel, media</div>
+          </div>
+        </div>
+        <div class="step-item" data-for="6">
+          <div class="step-dot"><span>6</span></div>
+          <div class="step-info">
+            <div class="step-title">Timeline &amp; Budget</div>
+            <div class="step-desc">When &amp; how much</div>
+          </div>
+        </div>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-badge">🔒 Your info stays private</div>
+        <div class="sidebar-contact">Questions? <a href="tel:+16617777777">Call us</a></div>
+      </div>
+
+    </div>
+  </aside>
+
+  <!-- ───── MAIN CONTENT ───── -->
+  <main class="content">
+
+    <!-- top progress bar -->
+    <div class="topbar">
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <div class="progress-label" id="progressLabel">Step 1 of 6</div>
+    </div>
+
+    <form id="onboardForm" novalidate>
+      <input type="hidden" name="_subject" value="New Website Onboarding — COAI">
+      <input type="hidden" name="_replyto" value="jasonm@coaibakersfield.com">
+
+      <!-- STEP 1 -->
+      <section class="panel active" data-step="1">
+        <div class="panel-header">
+          <div class="step-badge">Step 01</div>
+          <h1>Let's build your website</h1>
+          <p class="lead">Tell us about your business. We hand-code every site from scratch — no templates, no monthly platform fees. You own everything.</p>
+        </div>
+
+        <div class="fields">
+          <div class="field full">
+            <label class="field-label">Business / Brand Name <span class="req">*</span></label>
+            <input type="text" name="business_name" class="field-input" placeholder="e.g. Bakersfield Pro HVAC" required>
+          </div>
+
+          <div class="field full">
+            <label class="field-label">What does your business do? <span class="req">*</span></label>
+            <textarea name="business_description" class="field-input" rows="3" placeholder="One or two sentences — what you do and who you do it for." required></textarea>
+          </div>
+
+          <div class="field half">
+            <label class="field-label">Trade / Industry <span class="req">*</span></label>
+            <input type="text" name="industry" class="field-input" placeholder="e.g. HVAC, plumbing, electrical" required>
+          </div>
+
+          <div class="field half">
+            <label class="field-label">Years in Business</label>
+            <input type="text" name="years_in_business" class="field-input" placeholder="e.g. 5">
+          </div>
+
+          <div class="field half">
+            <label class="field-label">City / Service Area <span class="req">*</span></label>
+            <input type="text" name="service_area" class="field-input" placeholder="e.g. Bakersfield, CA" required>
+          </div>
+
+          <div class="field half">
+            <label class="field-label">Phone Number <span class="req">*</span></label>
+            <input type="tel" name="phone" class="field-input" placeholder="(661) 000-0000" required>
+          </div>
+
+          <div class="field full">
+            <label class="field-label">Business Email <span class="req">*</span></label>
+            <input type="email" name="email" class="field-input" placeholder="you@yourbusiness.com" required>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 2 -->
+      <section class="panel" data-step="2">
+        <div class="panel-header">
+          <div class="step-badge">Step 02</div>
+          <h1>Current web presence</h1>
+          <p class="lead">Helps us understand what we're starting from and what we need to improve or replace.</p>
+        </div>
+
+        <div class="fields">
+          <div class="field half">
+            <label class="field-label">Do you have a website?</label>
+            <select name="has_website" class="field-input">
+              <option value="no">No — starting fresh</option>
+              <option value="yes">Yes</option>
+            </select>
+          </div>
+
+          <div class="field half">
+            <label class="field-label">Do you own a domain?</label>
+            <select name="has_domain" class="field-input">
+              <option value="no">No — help me get one</option>
+              <option value="yes">Yes, I own one</option>
+            </select>
+          </div>
+
+          <div class="field full">
+            <label class="field-label">Current Website URL</label>
+            <input type="url" name="current_url" class="field-input" placeholder="https://yoursite.com">
+          </div>
+
+          <div class="field full">
+            <label class="field-label">Domain name (if you own one)</label>
+            <input type="text" name="domain_name" class="field-input" placeholder="yourbusiness.com">
+          </div>
+
+          <div class="field full">
+            <label class="field-label">What do you like or dislike about your current site?</label>
+            <textarea name="current_site_feedback" class="field-input" rows="3" placeholder="Be honest — this helps us improve on what's already there."></textarea>
+          </div>
+
+          <div class="field full">
+            <label class="field-label">Currently paying for Wix, GoDaddy, Squarespace, etc.?</label>
+            <input type="text" name="current_platform" class="field-input" placeholder="e.g. Wix at $29/mo — or just 'no'">
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 3 -->
+      <section class="panel" data-step="3">
+        <div class="panel-header">
+          <div class="step-badge">Step 03</div>
+          <h1>Goals for the new site</h1>
+          <p class="lead">What should this website actually accomplish? The more specific you are, the better we build it.</p>
+        </div>
+
+        <div class="fields">
+          <div class="field full">
+            <label class="field-label">Main goal of the website <span class="req">*</span></label>
+            <select name="main_goal" class="field-input" required>
+              <option value="">Select one</option>
+              <option value="generate_leads">Generate more calls / leads</option>
+              <option value="bookings">Get appointment or quote requests</option>
+              <option value="credibility">Look more professional / build trust</option>
+              <option value="sell_online">Sell products online</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="field full">
+            <label class="field-label">Top 3 things a visitor should be able to do</label>
+            <textarea name="visitor_actions" class="field-input" rows="3" placeholder="e.g. Call us instantly, request a free quote, see our past work, book an appointment"></textarea>
+          </div>
+
+          <div class="field full">
+            <label class="field-label">Who is your ideal customer?</label>
+            <textarea name="target_audience" class="field-input" rows="2" placeholder="e.g. Homeowners in Bakersfield needing same-day AC repair"></textarea>
+          </div>
+
+          <div class="field full">
+            <label class="field-label">Interested in LeadShield? (auto-texts missed callers within seconds)</label>
+            <select name="interested_leadshield" class="field-input">
+              <option value="not_sure">Not sure — tell me more</option>
+              <option value="yes">Yes, I want that</option>
+              <option value="no">No, just the website</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 4 -->
+      <section class="panel" data-step="4">
+        <div class="panel-header">
+          <div class="step-badge">Step 04</div>
+          <h1>Pages &amp; features</h1>
+          <p class="lead">Select everything you want included. We'll build only what you need — nothing more, nothing less.</p>
+        </div>
+
+        <div class="fields">
+          <div class="field full">
+            <label class="field-label">Pages needed</label>
+            <div class="tag-grid">
+              <label class="tag"><input type="checkbox" name="pages" value="Home"><span>Home</span></label>
+              <label class="tag"><input type="checkbox" name="pages" value="About"><span>About</span></label>
+              <label class="tag"><input type="checkbox" name="pages" value="Services"><span>Services</span></label>
+              <label class="tag"><input type="checkbox" name="pages" value="Pricing"><span>Pricing</span></label>
+              <label class="tag"><input type="checkbox" name="pages" value="Gallery"><span>Gallery / Past Work</span></label>
+              <label class="tag"><input type="checkbox" name="pages" value="Testimonials"><span>Testimonials</span></label>
+              <label class="tag"><input type="checkbox" name="pages" value="Service Areas"><span>Service Areas</span></label>
+              <label class="tag"><input type="checkbox" name="pages" value="FAQ"><span>FAQ</span></label>
+              <label class="tag"><input type="checkbox" name="pages" value="Blog"><span>Blog</span></label>
+              <label class="tag"><input type="checkbox" name="pages" value="Contact"><span>Contact</span></label>
+            </div>
+          </div>
+
+          <div class="field full">
+            <label class="field-label">Features needed</label>
+            <div class="tag-grid">
+              <label class="tag"><input type="checkbox" name="features" value="Contact form"><span>Contact Form</span></label>
+              <label class="tag"><input type="checkbox" name="features" value="Click-to-call"><span>Click-to-Call</span></label>
+              <label class="tag"><input type="checkbox" name="features" value="Online booking"><span>Online Booking</span></label>
+              <label class="tag"><input type="checkbox" name="features" value="Online payments"><span>Online Payments</span></label>
+              <label class="tag"><input type="checkbox" name="features" value="Live chat"><span>Live Chat</span></label>
+              <label class="tag"><input type="checkbox" name="features" value="Google Maps"><span>Google Maps</span></label>
+              <label class="tag"><input type="checkbox" name="features" value="Reviews widget"><span>Reviews Widget</span></label>
+              <label class="tag"><input type="checkbox" name="features" value="Social links"><span>Social Links</span></label>
+              <label class="tag"><input type="checkbox" name="features" value="24-7 banner"><span>24/7 Emergency Banner</span></label>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 5 -->
+      <section class="panel" data-step="5">
+        <div class="panel-header">
+          <div class="step-badge">Step 05</div>
+          <h1>Brand &amp; content</h1>
+          <p class="lead">Help us make it look and sound exactly like your business.</p>
+        </div>
+
+        <div class="fields">
+          <div class="field half">
+            <label class="field-label">Do you have a logo?</label>
+            <select name="has_logo" class="field-input">
+              <option value="no">No — I need one</option>
+              <option value="yes">Yes, I'll send it</option>
+            </select>
+          </div>
+
+          <div class="field half">
+            <label class="field-label">Do you have photos / videos?</label>
+            <select name="has_media" class="field-input">
+              <option value="no">No — need stock photos</option>
+              <option value="yes">Yes, I'll send them</option>
+            </select>
+          </div>
+
+          <div class="field full">
+            <label class="field-label">Brand colors (if any)</label>
+            <input type="text" name="brand_colors" class="field-input" placeholder="e.g. navy blue and gold — or 'open to suggestions'">
+          </div>
+
+          <div class="field full">
+            <label class="field-label">Overall style / vibe</label>
+            <select name="style_vibe" class="field-input">
+              <option value="">Select one</option>
+              <option value="modern_minimal">Modern &amp; minimal</option>
+              <option value="bold_colorful">Bold &amp; colorful</option>
+              <option value="professional">Professional / corporate</option>
+              <option value="rugged">Rugged &amp; trustworthy (trades)</option>
+              <option value="not_sure">Not sure — your call</option>
+            </select>
+          </div>
+
+          <div class="field full">
+            <label class="field-label">Websites you like (competitors or otherwise)</label>
+            <textarea name="design_inspiration" class="field-input" rows="2" placeholder="Paste 1–3 URLs — helps us understand your taste"></textarea>
+          </div>
+
+          <div class="field full">
+            <label class="field-label">Services &amp; prices to include</label>
+            <textarea name="content_notes" class="field-input" rows="3" placeholder="List your services, prices, packages — or say 'will send later'"></textarea>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 6 -->
+      <section class="panel" data-step="6">
+        <div class="panel-header">
+          <div class="step-badge">Step 06</div>
+          <h1>Timeline &amp; budget</h1>
+          <p class="lead">Last step. No pressure — even rough answers help us plan your build correctly.</p>
+        </div>
+
+        <div class="fields">
+          <div class="field half">
+            <label class="field-label">When do you need it live?</label>
+            <select name="timeline" class="field-input">
+              <option value="">Select one</option>
+              <option value="asap">ASAP</option>
+              <option value="2-4 weeks">2–4 weeks</option>
+              <option value="1-2 months">1–2 months</option>
+              <option value="flexible">Flexible</option>
+            </select>
+          </div>
+
+          <div class="field half">
+            <label class="field-label">Budget range</label>
+            <select name="budget" class="field-input">
+              <option value="">Select one</option>
+              <option value="500-1000">$500–$1,000</option>
+              <option value="1000-3000">$1,000–$3,000</option>
+              <option value="3000+">$3,000+</option>
+              <option value="not_sure">Not sure yet</option>
+            </select>
+          </div>
+
+          <div class="field full">
+            <label class="field-label">Best way &amp; time to reach you</label>
+            <input type="text" name="contact_preference" class="field-input" placeholder="e.g. Text anytime, call after 3pm, email only">
+          </div>
+
+          <div class="field full">
+            <label class="field-label">Anything else we should know?</label>
+            <textarea name="final_notes" class="field-input" rows="4" placeholder="Anything you want to add — special requirements, past bad experiences, what matters most..."></textarea>
+          </div>
+        </div>
+      </section>
+
+      <!-- SUCCESS -->
+      <section class="panel" data-step="7">
+        <div class="success-screen">
+          <div class="success-icon">✓</div>
+          <h1>You're locked in.</h1>
+          <p class="lead">We've got everything we need. The COAI team will reach out shortly to kick off your build. You'll own every line of code we write — no subscriptions, no BS.</p>
+          <div class="success-next">
+            <div class="next-item">📞 We'll call or text to confirm</div>
+            <div class="next-item">📋 We'll send a project summary</div>
+            <div class="next-item">🚀 Build begins within days</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- NAVIGATION -->
+      <div class="form-nav">
+        <button type="button" id="backBtn" class="btn btn-ghost hidden">← Back</button>
+        <div class="nav-right">
+          <button type="button" id="nextBtn" class="btn btn-primary">Continue →</button>
+          <button type="submit" id="submitBtn" class="btn btn-primary hidden">Submit →</button>
+        </div>
+      </div>
+
+    </form>
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
